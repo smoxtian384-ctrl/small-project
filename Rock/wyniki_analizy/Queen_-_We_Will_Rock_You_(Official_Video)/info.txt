@@ -1,0 +1,6 @@
+Utwór: Queen_-_We_Will_Rock_You_(Official_Video)
+Czas trwania: 134.54 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 246
+Data analizy: 2026-12-10 23:43:57

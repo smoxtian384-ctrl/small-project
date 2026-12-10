@@ -1,0 +1,6 @@
+Utwór: RnBoi_-_MON_BÉBÉ_(Clip_Officiel)
+Czas trwania: 130.54 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 262
+Data analizy: 2026-12-10 23:43:15

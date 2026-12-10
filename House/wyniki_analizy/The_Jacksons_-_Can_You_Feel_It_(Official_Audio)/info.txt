@@ -1,0 +1,6 @@
+Utwór: The_Jacksons_-_Can_You_Feel_It_(Official_Audio)
+Czas trwania: 361.53 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 1085
+Data analizy: 2026-12-10 23:43:28

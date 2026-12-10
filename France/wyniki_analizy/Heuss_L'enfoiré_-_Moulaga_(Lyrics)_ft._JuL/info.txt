@@ -1,0 +1,6 @@
+Utwór: Heuss_L'enfoiré_-_Moulaga_(Lyrics)_ft._JuL
+Czas trwania: 180.70 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 441
+Data analizy: 2026-12-10 23:43:03

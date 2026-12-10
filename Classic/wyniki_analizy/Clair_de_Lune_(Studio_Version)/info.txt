@@ -1,0 +1,6 @@
+Utwór: Clair_de_Lune_(Studio_Version)
+Czas trwania: 311.19 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 658
+Data analizy: 2026-12-10 23:42:54

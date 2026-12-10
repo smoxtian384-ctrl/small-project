@@ -1,0 +1,6 @@
+Utwór: Dave_Brubeck_-_Take_Five
+Czas trwania: 329.56 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 585
+Data analizy: 2026-12-10 23:43:30

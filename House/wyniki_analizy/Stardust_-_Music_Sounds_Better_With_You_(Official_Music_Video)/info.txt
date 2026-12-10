@@ -1,0 +1,6 @@
+Utwór: Stardust_-_Music_Sounds_Better_With_You_(Official_Music_Video)
+Czas trwania: 263.06 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 826
+Data analizy: 2026-12-10 23:43:25

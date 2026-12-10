@@ -1,0 +1,6 @@
+Utwór: Travis_Scott_-_goosebumps_(Official_Video)_ft._Kendrick_Lamar
+Czas trwania: 250.52 s
+Częstotliwość próbkowania: 44100 Hz
+Obwiednia: Szczytowa (po szczytach), wygładzanie 30 ms
+Onsety: czułość 35%, min. odstęp 150 ms, wykryto 744
+Data analizy: 2026-12-10 23:44:18
